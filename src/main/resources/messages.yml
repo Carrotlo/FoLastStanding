@@ -1,0 +1,204 @@
+# Edit messages here. Normal player/admin messages include {prefix}.
+# Item sprite tokens can be edited or removed. Unsupported servers, Bedrock players, and older Java clients receive clean text automatically.
+
+tokens:
+  prefix: ":iron_chestplate: {theme}FoLastStanding &8» {muted}"
+  theme: "&#03fc88"
+  muted: "&#a7b8b0"
+  white: "&#ffffff"
+  good: "&#3ecf8e"
+  bad: "&#ff5d73"
+
+startup-enabled: "{prefix}:lime_dye: {good}Enabled."
+startup-disabled: "{prefix}:red_dye: {bad}Disabled."
+startup-database-error: "{prefix}:redstone: {bad}SQLite failed. {muted}{error}"
+startup-kits-error: "{prefix}:redstone: {bad}Could not load kits.yml; kit edits and random-kit starts are unavailable until it is fixed. {muted}Inventory recovery remains active. {error}"
+startup-kit-gui-error: "{prefix}:redstone: {bad}Could not load the kit menus. {muted}{error}"
+startup-world-missing: "{prefix}:compass: {bad}Arena world {theme}{world}{bad} is not loaded. {muted}Load it with Multiverse-Core before starting the event."
+startup-command-missing: "{prefix}:paper: {bad}Command {theme}{command}{bad} is missing from plugin.yml."
+no-permission: "{prefix}:barrier: {bad}You do not have permission."
+player-only: "{prefix}:paper: {bad}Only players can use this."
+admin-usage: "{prefix}:paper: {muted}Usage: {theme}/{label} {usage}"
+admin-command-missing: "{prefix}:paper: {bad}Admin command missing from plugin.yml: {theme}{command}"
+admin-command-failed: "{prefix}:redstone: {bad}Command failed. {muted}{error}"
+admin-reload-success: "{prefix}:lime_dye: {good}Reloaded config, messages, sounds, and event settings."
+admin-reload-failed: "{prefix}:redstone: {bad}Reload failed at {theme}{step}{bad}. {muted}{error}"
+
+admin-help:
+  - "{prefix}:writable_book: {theme}/{label} editor {muted}- Open the event editor."
+  - "{prefix}:compass: {theme}/{label} arena info {muted}- Show arena validation details."
+  - "{prefix}:target: {theme}/{label} arena set {muted}- Set the arena center at your location."
+  - "{prefix}:compass: {theme}/{label} setreturn {muted}- Set where living players go after the event."
+  - "{prefix}:clock: {theme}/{label} start {muted}- Open a 5-minute manual registration window."
+  - "{prefix}:recovery_compass: {theme}/{label} stop {muted}- Stop and clean up the active event."
+  - "{prefix}:clock: {theme}/{label} status {muted}- Show current event status."
+  - "{prefix}:lime_dye: {theme}/{label} reload {muted}- Reload plugin settings."
+  - "{prefix}:map: {theme}/{label} version {muted}- Check for updates."
+
+blacklist-help:
+  - "{prefix}:barrier: {theme}/{label} blacklist <player> {muted}- Block a player from entering the event."
+  - "{prefix}:lime_dye: {theme}/{label} unblacklist <player> {muted}- Allow a player to enter again."
+blacklist-added: "{prefix}:barrier: {good}Blacklisted {theme}{player}{muted} from the event."
+blacklist-already-added: "{prefix}:redstone: {bad}{player} is already blacklisted."
+blacklist-removed: "{prefix}:lime_dye: {good}Removed {theme}{player}{muted} from the event blacklist."
+blacklist-not-found: "{prefix}:redstone: {bad}{player} is not on the event blacklist."
+
+queue-help:
+  - "{prefix}:name_tag: {theme}/laststanding join {muted}- Enter the next event."
+  - "{prefix}:barrier: {theme}/laststanding leave {muted}- Leave the queue before the event starts."
+  - "{prefix}:clock: {theme}/laststanding status {muted}- View event timing and queue size."
+queue-joined: "{prefix}:name_tag: {good}You joined Daily Last One Standing. {muted}Players: {theme}{players}{muted}/{theme}{maximum}{muted}. {bad}Solo play only; teaming is not allowed."
+queue-left: "{prefix}:barrier: {good}You left the Daily Last One Standing queue."
+queue-already-joined: "{prefix}:name_tag: {bad}You are already registered for this event."
+queue-not-joined: "{prefix}:name_tag: {bad}You are not registered for this event."
+queue-closed: "{prefix}:clock: {bad}Registration is not open right now. {muted}Next event: {theme}{next_start}{muted}."
+queue-full: "{prefix}:chest: {bad}The event is full at {theme}{maximum}{bad} players."
+queue-blacklisted: "{prefix}:barrier: {bad}You've been blacklisted from participating in the event! {muted}If you think this is an issue, make a ticket."
+queue-active: "{prefix}:iron_sword: {bad}The event is already active."
+queue-status:
+  - "{prefix}:iron_chestplate: {theme}Daily Last One Standing"
+  - "{prefix}:clock: {muted}Status: {theme}{status}"
+  - "{prefix}:name_tag: {muted}Queue: {theme}{players}{muted}/{theme}{maximum}"
+  - "{prefix}:clock: {muted}Next start: {theme}{next_start}"
+queue-not-enough: "{prefix}:redstone: {bad}Daily Last One Standing was cancelled. {muted}At least {theme}{minimum}{muted} players were required."
+queue-not-enough-player: "{prefix}:redstone: {bad}The event was cancelled because there were not enough players."
+queue-arena-not-set: "{prefix}:compass: {bad}The event arena has not been set. {muted}An admin must stand at its center and save it in the editor."
+queue-world-error: "{prefix}:compass: {bad}The event could not start because arena world {theme}{world}{bad} is unavailable."
+queue-arena-error: "{prefix}:target: {bad}The event could not start because the arena is not configured correctly."
+queue-return-not-set: "{prefix}:compass: {bad}The event could not start because no return point is set. {muted}Use /folaststandingadmin setreturn."
+queue-return-world-error: "{prefix}:compass: {bad}The return point world {theme}{world}{bad} is not loaded."
+queue-no-kits: "{prefix}:chest: {bad}The event could not start because random kit mode has no usable kits. {muted}Add at least one kit with items in the editor."
+queue-kits-unavailable: "{prefix}:chest_minecart: {bad}No event kits are ready yet. {muted}Ask staff to add a kit with items."
+queue-kit-menu-unavailable: "{prefix}:redstone: {bad}The kit menu is unavailable. {muted}Ask staff to check the GUI files."
+queue-kit-no-longer-available: "{prefix}:chest_minecart: {bad}That kit is no longer available. {muted}Choose another kit."
+event-teleport-failed: "{prefix}:ender_pearl: {bad}You could not be teleported into the event arena, so you were not entered."
+event-kit-entry-failed: "{prefix}:chest: {bad}Your kit could not be prepared, so you were not entered into the event."
+event-kit-restore-failed: "{prefix}:redstone: {bad}Your original inventory could not be restored yet. {muted}Please contact staff; your saved items remain in the plugin database."
+event-kit-restore-pending: "{prefix}:chest: {bad}Your previous event inventory is still being restored. {muted}Try joining again shortly."
+
+event-queued: "{prefix}:name_tag: {good}You are registered. {muted}The event starts in {theme}{remaining}{muted}. Solo play only."
+event-started: "{prefix}:iron_sword: {good}You entered Daily Last One Standing. {muted}Your items are yours, but death means item loss."
+event-started-kit: "{prefix}:iron_sword: {good}You entered with the {theme}{kit}{good} kit. {muted}Your own inventory will be restored after the event."
+event-grace-start: "{prefix}:clock: {good}Spread out! {muted}PvP and building are disabled for {theme}{remaining}{muted}."
+event-grace-countdown: "{prefix}:clock: {muted}PvP begins in {theme}{remaining}{muted}. Keep moving."
+event-grace-ended: "{prefix}:iron_sword: {good}PvP is now enabled. {muted}Last player alive wins."
+event-blocked-command: "{prefix}:barrier: {bad}That command is blocked during Daily Last One Standing."
+event-cannot-leave: "{prefix}:barrier: {bad}You can only leave the queue before the event starts. {muted}Disconnecting during the event counts as a death."
+event-eliminated: "{prefix}:red_dye: {bad}You have been eliminated from Daily Last One Standing."
+event-rollback-limit: "{prefix}:barrier: {bad}The arena rollback limit has been reached. {muted}Further block changes are disabled for this event."
+event-no-winner: "{prefix}:redstone: {muted}Daily Last One Standing ended with no winner."
+event-reward-failed: "{prefix}:redstone: {bad}Reward command failed for {theme}{player}{bad}: {muted}{error}"
+event-status: "{prefix}:clock: {muted}Phase: {theme}{phase}{muted}; alive: {theme}{alive}{muted}; queued: {theme}{queued}"
+event-admin-started: "{prefix}:iron_sword: {good}Started a manual Daily Last One Standing event."
+event-admin-registration-opened: "{prefix}:clock: {good}Opened manual registration. {muted}Daily Last One Standing starts in {theme}{remaining}{muted}."
+event-admin-registration-open: "{prefix}:clock: {bad}Registration is already open. {muted}The event starts in {theme}{remaining}{muted}."
+event-admin-stopped: "{prefix}:recovery_compass: {good}Stopped and cleaned up the active event."
+event-admin-no-active: "{prefix}:redstone: {bad}No event is active."
+event-admin-arena: "{prefix}:compass: {theme}Arena: {muted}{world} {theme}center {muted}{center} {theme}radius {muted}{radius} {theme}world loaded {muted}{loaded}"
+event-admin-return-set: "{prefix}:compass: {good}Set the event return point to your current location."
+editor-opened: "{prefix}:writable_book: {good}Event editor opened."
+editor-saved: "{prefix}:lime_dye: {good}Saved {theme}{setting}{muted}."
+editor-invalid: "{prefix}:red_dye: {bad}Invalid value. {muted}{reason}"
+editor-entry-added: "{prefix}:paper: {good}Added {theme}{entry}{muted}."
+editor-entry-removed: "{prefix}:lava_bucket: {good}Removed {theme}{entry}{muted}."
+editor-entry-exists: "{prefix}:redstone: {bad}That entry already exists."
+editor-entry-missing: "{prefix}:redstone: {bad}That entry was not found."
+editor-prompt-command: "{prefix}:paper: {muted}Enter a command root without /, or type {theme}cancel{muted}."
+editor-prompt-reward: "{prefix}:anvil: {muted}Enter a console command. Use {theme}%player% {muted}or {theme}%uuid%{muted}, or type {theme}cancel{muted}."
+editor-dialog-description: "Edit Daily Last One Standing settings."
+editor-dialog-label: "Value"
+editor-dialog-hint: "Type a value or cancel"
+editor-dialog-reward-description: "Runs from the server console when that placement is earned."
+editor-dialog-reward-label: "Console command"
+editor-dialog-reward-hint: "Example: coins give %player% 1000"
+editor-dialog-blacklist-description: "Enter the player name to blacklist from the event."
+editor-dialog-blacklist-label: "Player IGN"
+editor-dialog-blacklist-hint: "Type a player name or cancel"
+editor-dialog-kit-description: "Create a named kit for random kit mode."
+editor-dialog-kit-label: "Kit name"
+editor-dialog-kit-hint: "Letters, numbers, spaces, _ or -; or cancel"
+editor-dialog-save: "Save"
+editor-dialog-cancel: "Cancel"
+kit-invalid-name: "{prefix}:red_dye: {bad}Kit names may use letters, numbers, spaces, _ and -, up to 32 characters."
+kit-limit: "{prefix}:chest_minecart: {bad}You can configure at most three event kits. {muted}Remove a kit before adding another."
+kit-load-error: "{prefix}:redstone: {bad}This kit contains unreadable item data. {muted}Check kits.yml before using it."
+kit-save-error: "{prefix}:redstone: {bad}Could not save the kit. {muted}{error}"
+kit-editor-hint: "{prefix}:paper: {muted}Hold an item on your cursor, then left-click a kit slot. Right-click to clear it."
+kit-delete-confirm: "Delete {kit} permanently?"
+
+phase:
+  idle: "Idle"
+  registration: "Registration Open"
+  grace_period: "Spread Out"
+  open_battle: "Open Battle"
+  collapse: "The Collapse"
+  final_circle: "Final Circle"
+  cleanup: "Restoring Arena"
+
+title:
+  grace:
+    title: "{theme}:clock: {white}SPREAD OUT!"
+    subtitle: "{muted}PvP begins in {theme}{remaining}"
+  fifteen:
+    title: "{theme}:clock: {white}DAILY LAST ONE STANDING"
+    subtitle: "{muted}Starts in {theme}{remaining}{muted} • {white}/laststanding join"
+  five:
+    title: "{theme}:clock: {white}DAILY LAST ONE STANDING"
+    subtitle: "{bad}STARTS IN 5 MINUTES! {muted}• Solo play only"
+  one:
+    title: "{theme}:clock: {white}DAILY LAST ONE STANDING"
+    subtitle: "{bad}STARTS IN 1 MINUTE! {muted}• Get ready"
+  start:
+    title: "{good}:iron_sword: {white}THE DAILY LAST ONE STANDING HAS BEGUN!"
+    subtitle: "{muted}Solo play only {theme}• {white}Last player alive wins"
+  final:
+    title: "{theme}:compass: {white}FINAL CIRCLE"
+    subtitle: "{muted}The border is now {theme}{final_size}x{final_size}"
+  winner:
+    title: "{theme}:golden_helmet: {white}DAILY CHAMPIONS"
+    subtitle: "{good}{winner} {white}wins!"
+
+# Standalone boss bar text; no chat prefix.
+bossbar:
+  registration: "{theme}:clock: {white}Event starts in {theme}{time} {muted}• {white}/laststanding join"
+
+# Chat announcements are separate from titles. Edit these without changing the title visuals.
+announcement:
+  fifteen: "{prefix}:clock: {theme}Daily Last One Standing {white}starts in {theme}{remaining}{white}! {muted}Join with {theme}/laststanding join"
+  five: "{prefix}:clock: {theme}Daily Last One Standing {white}starts in {bad}5 minutes{white}! {muted}Join with {theme}/laststanding join"
+  one: "{prefix}:clock: {theme}Daily Last One Standing {white}starts in {bad}1 minute{white}! {muted}Join with {theme}/laststanding join"
+  start: "{prefix}:iron_sword: {good}Daily Last One Standing has begun! {muted}Last player alive wins."
+
+podium:
+  header: "{prefix}:golden_helmet: {theme}Daily Last One Standing Champions"
+  first: "{prefix}:gold_block: {player} Wins"
+  second: "{prefix}:iron_block: 2nd Place: {player}"
+  third: "{prefix}:copper_block: 3rd Place: {player}"
+
+discord:
+  # Every Discord webhook is an embed. You can edit its colour, image, footer, titles, and descriptions here.
+  # Embed descriptions support Discord Markdown: **bold**, `inline code`, and line breaks via \n.
+  prize: "1000 coins"
+  join-instruction: "Run `/laststanding join` in-game to join."
+  embed:
+    # Use a hexadecimal value in the form 0xRRGGBB. The default is 0x03fc88.
+    color: "0x03fc88"
+    footer: "Daily Last One Standing"
+    fifteen:
+      title: "⚔️ DAILY LAST ONE STANDING IN {remaining}!"
+      description: "🏆 **1 Winner**\n🎁 **Prize:** {prize}\n\n{join_instruction}"
+    five:
+      title: "⚔️ DAILY LAST ONE STANDING IN 5 MINUTES!"
+      description: "🏆 **1 Winner**\n🎁 **Prize:** {prize}\n\n{join_instruction}"
+    one:
+      title: "⚔️ DAILY LAST ONE STANDING IN 1 MINUTE!"
+      description: "🏆 **1 Winner**\n🎁 **Prize:** {prize}\n\n{join_instruction}"
+    start:
+      title: "🔥 DAILY LAST ONE STANDING HAS BEGUN! 🔥"
+      description: "**{players} players entered.**\n\nLast player alive wins."
+    finished:
+      title: "🏆 DAILY LAST ONE STANDING CHAMPIONS"
+      description: "🥇 **{first}**\n🥈 **{second}**\n🥉 **{third}**"
+    no-winner:
+      title: "⚔️ DAILY LAST ONE STANDING ENDED"
+      description: "No winner was decided this time."

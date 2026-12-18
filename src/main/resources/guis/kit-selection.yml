@@ -1,0 +1,112 @@
+title: "&8ꜱᴇʟᴇᴄᴛ ᴀ ᴋɪᴛ"
+rows: 3
+filler:
+  enabled: true
+  material: "GRAY_STAINED_GLASS_PANE"
+  name: " "
+buttons:
+  kit_one:
+    slot: 11
+    enabled: true
+    material: "CHEST_MINECART"
+    name: ":chest_minecart: {theme}&l{kit_one}"
+    lore:
+      - "&8ʙᴜᴛᴛᴏɴ"
+      - " "
+      - "&eℹ Information ↓"
+      - "&7&l | &fLeft-click to select."
+      - "&7&l | &fRight-click to preview."
+      - " "
+      - "{good}→ Click to choose or preview ←"
+    actions:
+      left: "kit.select"
+      right: "kit.preview"
+    states:
+      selected:
+        material: "MINECART"
+        name: ":minecart: {good}&l{kit_one}"
+        lore:
+          - "&8ʙᴜᴛᴛᴏɴ"
+          - " "
+          - "&eℹ Information ↓"
+          - "&7&l | &fSelected. Close the menu to lock in."
+          - "&7&l | &fRight-click to preview."
+          - " "
+          - "{good}→ Click to choose or preview ←"
+        glow: true
+      empty:
+        visible: false
+        clickable: false
+  kit_two:
+    slot: 13
+    enabled: true
+    material: "CHEST_MINECART"
+    name: ":chest_minecart: {theme}&l{kit_two}"
+    lore:
+      - "&8ʙᴜᴛᴛᴏɴ"
+      - " "
+      - "&eℹ Information ↓"
+      - "&7&l | &fLeft-click to select."
+      - "&7&l | &fRight-click to preview."
+      - " "
+      - "{good}→ Click to choose or preview ←"
+    actions:
+      left: "kit.select"
+      right: "kit.preview"
+    states:
+      selected:
+        material: "MINECART"
+        name: ":minecart: {good}&l{kit_two}"
+        lore:
+          - "&8ʙᴜᴛᴛᴏɴ"
+          - " "
+          - "&eℹ Information ↓"
+          - "&7&l | &fSelected. Close the menu to lock in."
+          - "&7&l | &fRight-click to preview."
+          - " "
+          - "{good}→ Click to choose or preview ←"
+        glow: true
+      empty:
+        visible: false
+        clickable: false
+  kit_three:
+    slot: 15
+    enabled: true
+    material: "CHEST_MINECART"
+    name: ":chest_minecart: {theme}&l{kit_three}"
+    lore:
+      - "&8ʙᴜᴛᴛᴏɴ"
+      - " "
+      - "&eℹ Information ↓"
+      - "&7&l | &fLeft-click to select."
+      - "&7&l | &fRight-click to preview."
+      - " "
+      - "{good}→ Click to choose or preview ←"
+    actions:
+      left: "kit.select"
+      right: "kit.preview"
+    states:
+      selected:
+        material: "MINECART"
+        name: ":minecart: {good}&l{kit_three}"
+        lore:
+          - "&8ʙᴜᴛᴛᴏɴ"
+          - " "
+          - "&eℹ Information ↓"
+          - "&7&l | &fSelected. Close the menu to lock in."
+          - "&7&l | &fRight-click to preview."
+          - " "
+          - "{good}→ Click to choose or preview ←"
+        glow: true
+      empty:
+        visible: false
+        clickable: false
+decorations:
+  hint:
+    slots:
+      - 22
+    material: "BOOK"
+    name: "{theme}&lKIT CHOICE"
+    lore:
+      - "&fClose the menu to keep your choice."
+      - "&fNo choice? A random kit is assigned."

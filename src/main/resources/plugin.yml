@@ -1,0 +1,28 @@
+name: FoLastStanding
+description: Daily Last One Standing PvP event.
+version: '${version}'
+
+main: me.foesio.foLastStanding.FoLastStanding
+api-version: '1.21'
+
+authors: [ Carrotio ]
+softdepend: [ Multiverse-Core ]
+
+commands:
+  laststanding:
+    description: Join and leave the Daily Last One Standing queue.
+    usage: /<command> <join|leave|status|help>
+  folaststandingadmin:
+    description: FoLastStanding admin command.
+    aliases: [ laststandingadmin ]
+    usage: /<command> <editor|arena|setreturn|start|stop|status|version|reload|blacklist|unblacklist>
+
+permissions:
+  folaststanding.admin:
+    description: Allows FoLastStanding administration.
+    default: op
+    children:
+      folaststanding.blacklist: true
+  folaststanding.blacklist:
+    description: Allows adding and removing player names from the event blacklist.
+    default: false

@@ -1,0 +1,78 @@
+title: "&8ᴋɪᴛ ᴘʀᴇᴠɪᴇᴡ"
+rows: 6
+filler:
+  enabled: true
+  material: "GRAY_STAINED_GLASS_PANE"
+  name: " "
+buttons:
+  back:
+    slot: 49
+    enabled: true
+    material: "ARROW"
+    action: "kit.back"
+    name: ":arrow: {theme}&lBACK"
+    lore:
+      - "&8ʙᴜᴛᴛᴏɴ"
+      - " "
+      - "&eℹ Information ↓"
+      - "&7&l | &fReturn to the kit choices."
+      - " "
+      - "{good}→ Click to return to kit choices ←"
+decorations:
+  info:
+    slots:
+      - 44
+    material: "WRITABLE_BOOK"
+    name: "{theme}&l{kit}"
+    lore:
+      - "&fPreview only. Items are given when the match starts."
+entries:
+  items:
+    slots:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      - 16
+      - 17
+      - 18
+      - 19
+      - 20
+      - 21
+      - 22
+      - 23
+      - 24
+      - 25
+      - 26
+      - 27
+      - 28
+      - 29
+      - 30
+      - 31
+      - 32
+      - 33
+      - 34
+      - 35
+      - 36
+      - 37
+      - 38
+      - 39
+      - 40
+    source-item:
+      lore:
+        mode: "preserve"
+    empty-item:
+      material: "LIGHT_GRAY_STAINED_GLASS_PANE"
+      name: " "

@@ -1,0 +1,95 @@
+# Need help or want support? Join the Discord: https://discord.gg/kEF77QCfu7
+
+# DO NOT CHANGE
+config-version: 1
+
+native-dialogs:
+  enabled: true
+  warn-on-fallback: true
+
+schedule:
+  enabled: true
+  time: "16:30"
+  timezone: "America/Chicago"
+  # At least 5 minutes while the countdown boss bar is enabled.
+  registration-minutes: 15
+
+bossbar:
+  enabled: true
+
+players:
+  minimum: 2
+  maximum: 100
+  # own-inventory keeps the existing item-loss rules. random-kit uses up to three kits from kits.yml.
+  # Players choose a kit when joining, or receive a random one if they make no choice.
+  # Their original inventory is restored after death or the event.
+  inventory-mode: own-inventory
+  # Player names are matched without regard to capitalization. Blacklisted players cannot join the event.
+  blacklist: []
+
+arena:
+  # Set this from the editor while standing at the arena center.
+  world: ""
+  center: {}
+  radius: 100.0
+  building-enabled: true
+  rollback: true
+  # Players spawn at the arena center, then have this long to spread out before PvP begins.
+  grace-period: 30s
+  # Maximum unique blocks remembered for restoration during one event. Further block changes are denied once this is reached.
+  rollback-max-blocks: 50000
+  border:
+    collapse-after: 5m
+    final-size: 5.0
+    shrink-speed: 8.0
+    damage-buffer: 0.0
+    damage-amount: 1.0
+    warning-distance: 8
+    warning-time: 10
+
+# Set with /folaststandingadmin setreturn. Living players go here when the event ends.
+return-point: {}
+
+rules:
+  blocked-commands:
+    - tp
+    - teleport
+    - tpa
+    - tpaccept
+    - tpahere
+    - home
+    - spawn
+    - warp
+    - rtp
+    - back
+    - fly
+    - gamemode
+    - spectate
+  prevent-portals: true
+  prevent-external-teleport: true
+
+announcements:
+  registration-audience: all
+  five-minute-audience: all
+  one-minute-audience: all
+  start-audience: participants
+
+rewards:
+  # Example: coins give %player% 1000
+  first: []
+  second: []
+  third: []
+
+discord-webhook:
+  enabled: false
+  webhook-url: ""
+  username: "Daily Last One Standing"
+  avatar-url: ""
+  log-failures: true
+  events:
+    daily-last-standing-15m: true
+    daily-last-standing-5m: true
+    daily-last-standing-1m: true
+    daily-last-standing-start: true
+    daily-last-standing-finished: true
+    daily-last-standing-no-winner: true
